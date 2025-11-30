@@ -1,0 +1,5 @@
+# Requisitos do Sistema BiblioTech
+
+1. RF001 - Cadastro de Livros: O sistema deve permitir inserir título, autor e ISBN.
+2. RF002 - Cadastro de Usuários: Nome, matrícula e e-mail.
+3. RF003 - Empréstimo: Registrar data de saída e data prevista de devolução.
