@@ -1,0 +1,6 @@
+# Manual do Usuário - BiblioTech v1.0
+
+## Como cadastrar um livro
+1. Abra o menu "Acervo".
+2. Clique em "Novo".
+3. Preencha os dados e salve.
