@@ -1,0 +1,9 @@
+# Simulação da classe principal
+class Livro
+    def __init__(self, titulo, autor)
+        self.titulo = titulo
+        self.autor = autor
+
+    def emprestar(self)
+        print(Livro emprestado com sucesso)
+        # TODO Implementar conexão com banco de dados
